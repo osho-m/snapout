@@ -49,6 +49,8 @@ Other tools that support [Agent Skills](https://agentskills.io/specification) ca
 
 You can add a constraint in the same message, such as `/snapout diagnose only. Don't edit files.`
 
+Guard mode stays active in the current conversation until you say `/snapout off` or `$snapout off`. If you start a new conversation, enable guard mode again. To check a specific blockage without leaving guard mode on, use `/snapout` or `$snapout` on its own.
+
 ### Switching tools mid-task
 
 Ask for a handoff, review it for sensitive details, and paste it into the next chat.
