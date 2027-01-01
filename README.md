@@ -12,7 +12,7 @@ If there's no good answer, it looks for a check that can settle the issue. If a 
 
 [Download Snapout](https://github.com/osho-m/snapout/releases/latest/download/snapout.zip) · [Read the entire skill](skills/snapout/SKILL.md) · [Try the demo](#try-the-demo)
 
-![Workflow: Identify the repeated failed fix. State what changed since the last attempt. Test a prediction before retrying](demo-workflow.gif)
+![Demo: 1. The unmodified demo fails one check; 2. Fix on a scratch copy of the demo; 3. Recheck on the copy passes. Sources: One-line change made on a copy; the repo demo stays broken on purpose; Real output.](demo-workflow.gif)
 
 ## Install
 
