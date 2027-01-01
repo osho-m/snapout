@@ -12,6 +12,8 @@ If there's no good answer, it looks for a check that can settle the issue. If a 
 
 [Download Snapout](https://github.com/osho-m/snapout/releases/latest/download/snapout.zip) · [Read the entire skill](skills/snapout/SKILL.md) · [Try the demo](#try-the-demo)
 
+![Workflow: Identify the repeated failed fix. State what changed since the last attempt. Test a prediction before retrying](demo-workflow.gif)
+
 ## Install
 
 Run this in your project with the [skills CLI](https://github.com/vercel-labs/skills).
